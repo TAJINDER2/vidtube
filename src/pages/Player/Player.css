@@ -1,0 +1,22 @@
+.player {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+.player-icon {
+  position: absolute;
+  top: 30px;
+  left: 20px;
+  width: 80px;
+  height: 40px;
+  cursor: pointer;
+}
+.player-info {
+  display: flex;
+  margin-left: 110px;
+  margin-right: 110px;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}

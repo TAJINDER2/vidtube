@@ -1,0 +1,53 @@
+.herosection img {
+  width: 100%;
+  margin-top: 90px;
+  position: relative;
+  height: 600px;
+}
+.herobtns {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  left: 600px;
+  top: 500px;
+}
+.hero-btn {
+  background-color: rgba(255, 255, 255, 0.44);
+  color: black;
+  width: 140px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 12px;
+}
+@media (max-width: 800px) {
+  .herobtns {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    left: 250px;
+    top: 500px;
+  }
+}
+@media (max-width: 600px) {
+  .herobtns {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    left: 250px;
+    top: 500px;
+  }
+}
+@media (max-width: 400px) {
+  .herobtns {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    left: 50px;
+    top: 500px;
+  }
+}
